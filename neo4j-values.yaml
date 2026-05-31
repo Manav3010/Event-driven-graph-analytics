@@ -1,0 +1,20 @@
+neo4j:
+  name: graph-standalone
+  edition: community
+
+  # required by the chart
+  acceptLicenseAgreement: "yes"
+
+  # project-required password (must match exactly)
+  password: "CHANGE_ME"
+
+  resources:
+    cpu: "0.5"
+    memory: "2Gi"
+
+volumes:
+  data:
+    mode: "defaultStorageClass"
+    defaultStorageClass:
+      requests:
+        storage: 2Gi
